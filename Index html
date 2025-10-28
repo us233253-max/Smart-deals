@@ -3,10 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Smart Deals - 49% OFF on Premium Smartphones</title>
-    <meta name="description" content="Smart Deals - Get 49% discount on all premium smartphones. Best deals on iPhone, Samsung, Google Pixel, OnePlus and more.">
-    <meta name="keywords" content="smartphones, mobile deals, iPhone offers, Samsung discount, Google Pixel sale, OnePlus offers, 49% off">
+    <title>Smart Deals - Premium Smartphone Store</title>
+    <meta name="description" content="Get 49% discount on all premium smartphones - iPhone, Samsung, Google Pixel, OnePlus and more">
     <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
         :root {
             --primary: #2565e1;
             --secondary: #ff4757;
@@ -15,23 +21,12 @@
             --light: #f1f2f6;
             --text: #2f3542;
             --text-light: #747d8c;
-            --shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-            --radius: 12px;
-            --transition: all 0.3s ease;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
         }
 
         body {
             background-color: #f9fafc;
             color: var(--text);
             line-height: 1.6;
-            overflow-x: hidden;
         }
 
         .container {
@@ -40,15 +35,12 @@
             margin: 0 auto;
         }
 
-        /* Header Styles */
+        /* Header */
         header {
             background: linear-gradient(135deg, var(--primary) 0%, #1e56d0 100%);
             color: white;
             padding: 1.5rem 0;
-            box-shadow: var(--shadow);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
         }
 
         .header-container {
@@ -60,17 +52,10 @@
         .logo {
             font-size: 1.8rem;
             font-weight: 800;
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
         }
 
         .logo span {
             color: var(--accent);
-        }
-
-        .logo-icon {
-            font-size: 2rem;
         }
 
         .discount-banner {
@@ -80,26 +65,9 @@
             padding: 0.8rem;
             font-weight: 700;
             font-size: 1.2rem;
-            position: relative;
-            overflow: hidden;
         }
 
-        .discount-banner::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: -100%;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
-            animation: shine 3s infinite;
-        }
-
-        @keyframes shine {
-            0% { left: -100%; }
-            100% { left: 100%; }
-        }
-
+        /* Navigation */
         nav ul {
             display: flex;
             list-style: none;
@@ -112,30 +80,11 @@
             font-weight: 600;
             padding: 0.5rem 1rem;
             border-radius: 30px;
-            transition: var(--transition);
+            transition: all 0.3s ease;
         }
 
         nav ul li a:hover {
             background-color: rgba(255,255,255,0.15);
-        }
-
-        .header-actions {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-        }
-
-        .search-btn, .cart-btn {
-            background: none;
-            border: none;
-            color: white;
-            font-size: 1.2rem;
-            cursor: pointer;
-            transition: var(--transition);
-        }
-
-        .search-btn:hover, .cart-btn:hover {
-            color: var(--accent);
         }
 
         /* Hero Section */
@@ -169,7 +118,7 @@
             font-weight: 700;
             text-decoration: none;
             font-size: 1.1rem;
-            transition: var(--transition);
+            transition: all 0.3s ease;
             cursor: pointer;
             box-shadow: 0 5px 15px rgba(46, 213, 115, 0.3);
         }
@@ -177,45 +126,6 @@
         .btn:hover {
             transform: translateY(-5px);
             box-shadow: 0 10px 25px rgba(46, 213, 115, 0.4);
-        }
-
-        .btn-secondary {
-            background: transparent;
-            color: white;
-            border: 2px solid white;
-            box-shadow: none;
-            margin-left: 1rem;
-        }
-
-        .btn-secondary:hover {
-            background: white;
-            color: var(--primary);
-        }
-
-        /* Brands Section */
-        .brands {
-            padding: 3rem 0;
-            background: white;
-        }
-
-        .brands-container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 2rem;
-        }
-
-        .brand-logo {
-            height: 40px;
-            opacity: 0.7;
-            transition: var(--transition);
-            filter: grayscale(1);
-        }
-
-        .brand-logo:hover {
-            opacity: 1;
-            filter: grayscale(0);
         }
 
         /* Products Section */
@@ -228,43 +138,6 @@
             margin-bottom: 3rem;
             font-size: 2.5rem;
             color: var(--dark);
-            position: relative;
-        }
-
-        .section-title::after {
-            content: '';
-            position: absolute;
-            bottom: -10px;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 80px;
-            height: 4px;
-            background: var(--accent);
-            border-radius: 2px;
-        }
-
-        .filter-buttons {
-            display: flex;
-            justify-content: center;
-            gap: 1rem;
-            margin-bottom: 3rem;
-            flex-wrap: wrap;
-        }
-
-        .filter-btn {
-            background: white;
-            border: 2px solid var(--light);
-            padding: 0.7rem 1.5rem;
-            border-radius: 30px;
-            font-weight: 600;
-            cursor: pointer;
-            transition: var(--transition);
-        }
-
-        .filter-btn.active, .filter-btn:hover {
-            background: var(--primary);
-            color: white;
-            border-color: var(--primary);
         }
 
         .product-grid {
@@ -275,11 +148,10 @@
 
         .product-card {
             background: white;
-            border-radius: var(--radius);
+            border-radius: 12px;
             overflow: hidden;
-            box-shadow: var(--shadow);
-            transition: var(--transition);
-            position: relative;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
         }
 
         .product-card:hover {
@@ -297,7 +169,6 @@
             border-radius: 30px;
             font-size: 0.8rem;
             font-weight: 700;
-            z-index: 2;
         }
 
         .product-image {
@@ -308,14 +179,12 @@
             justify-content: center;
             padding: 1.5rem;
             position: relative;
-            overflow: hidden;
         }
 
         .product-image img {
             max-height: 100%;
             max-width: 100%;
-            transition: var(--transition);
-            object-fit: contain;
+            transition: all 0.3s ease;
         }
 
         .product-card:hover .product-image img {
@@ -324,12 +193,6 @@
 
         .product-info {
             padding: 1.5rem;
-        }
-
-        .product-category {
-            color: var(--text-light);
-            font-size: 0.9rem;
-            margin-bottom: 0.5rem;
         }
 
         .product-title {
@@ -366,25 +229,6 @@
             font-weight: 700;
         }
 
-        .product-features {
-            list-style: none;
-            margin-bottom: 1.5rem;
-        }
-
-        .product-features li {
-            margin-bottom: 0.5rem;
-            font-size: 0.9rem;
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-
-        .product-features li::before {
-            content: '✓';
-            color: var(--accent);
-            font-weight: bold;
-        }
-
         .product-actions {
             display: flex;
             gap: 0.8rem;
@@ -397,7 +241,7 @@
             border-radius: 8px;
             font-weight: 600;
             cursor: pointer;
-            transition: var(--transition);
+            transition: all 0.3s ease;
         }
 
         .buy-btn {
@@ -412,43 +256,10 @@
         .cart-add-btn {
             background: var(--light);
             color: var(--text);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.5rem;
         }
 
         .cart-add-btn:hover {
             background: #e4e6eb;
-        }
-
-        /* Ad Sections */
-        .ad-section {
-            margin: 4rem 0;
-            text-align: center;
-            background: white;
-            padding: 2rem;
-            border-radius: var(--radius);
-            box-shadow: var(--shadow);
-            border: 1px dashed #dcdde1;
-        }
-
-        .ad-label {
-            font-size: 0.9rem;
-            color: var(--text-light);
-            margin-bottom: 0.5rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        .ad-container {
-            min-height: 280px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: #f9fafc;
-            border-radius: 8px;
-            padding: 1.5rem;
         }
 
         /* Features Section */
@@ -466,13 +277,13 @@
         .feature-card {
             text-align: center;
             padding: 2rem 1.5rem;
-            border-radius: var(--radius);
-            transition: var(--transition);
+            border-radius: 12px;
+            transition: all 0.3s ease;
         }
 
         .feature-card:hover {
             transform: translateY(-5px);
-            box-shadow: var(--shadow);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
         }
 
         .feature-icon {
@@ -504,18 +315,6 @@
         .footer-column h3 {
             margin-bottom: 1.5rem;
             font-size: 1.2rem;
-            position: relative;
-            padding-bottom: 0.8rem;
-        }
-
-        .footer-column h3::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 40px;
-            height: 3px;
-            background: var(--accent);
         }
 
         .footer-column ul {
@@ -529,68 +328,11 @@
         .footer-column ul li a {
             color: #a4b0be;
             text-decoration: none;
-            transition: var(--transition);
+            transition: all 0.3s ease;
         }
 
         .footer-column ul li a:hover {
             color: white;
-            padding-left: 5px;
-        }
-
-        .newsletter-form {
-            display: flex;
-            margin-top: 1.5rem;
-        }
-
-        .newsletter-input {
-            flex: 1;
-            padding: 0.8rem 1rem;
-            border: none;
-            border-radius: 4px 0 0 4px;
-            background: #3d4450;
-            color: white;
-        }
-
-        .newsletter-input::placeholder {
-            color: #a4b0be;
-        }
-
-        .newsletter-btn {
-            background: var(--primary);
-            color: white;
-            border: none;
-            padding: 0 1.2rem;
-            border-radius: 0 4px 4px 0;
-            cursor: pointer;
-            transition: var(--transition);
-        }
-
-        .newsletter-btn:hover {
-            background: #1a56d0;
-        }
-
-        .social-links {
-            display: flex;
-            gap: 1rem;
-            margin-top: 1.5rem;
-        }
-
-        .social-link {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 40px;
-            height: 40px;
-            background: #3d4450;
-            border-radius: 50%;
-            color: white;
-            text-decoration: none;
-            transition: var(--transition);
-        }
-
-        .social-link:hover {
-            background: var(--primary);
-            transform: translateY(-3px);
         }
 
         .copyright {
@@ -601,18 +343,7 @@
             font-size: 0.9rem;
         }
 
-        /* Responsive Design */
-        @media (max-width: 992px) {
-            .hero h1 {
-                font-size: 2.8rem;
-            }
-            
-            .brands-container {
-                justify-content: center;
-                gap: 2.5rem;
-            }
-        }
-
+        /* Responsive */
         @media (max-width: 768px) {
             .header-container {
                 flex-direction: column;
@@ -631,46 +362,8 @@
                 font-size: 2.2rem;
             }
             
-            .hero p {
-                font-size: 1.1rem;
-            }
-            
             .section-title {
                 font-size: 2rem;
-            }
-            
-            .btn {
-                padding: 0.8rem 1.8rem;
-                font-size: 1rem;
-            }
-        }
-
-        @media (max-width: 576px) {
-            .filter-buttons {
-                gap: 0.5rem;
-            }
-            
-            .filter-btn {
-                padding: 0.6rem 1.2rem;
-                font-size: 0.9rem;
-            }
-            
-            .product-actions {
-                flex-direction: column;
-            }
-            
-            .newsletter-form {
-                flex-direction: column;
-            }
-            
-            .newsletter-input, .newsletter-btn {
-                border-radius: 4px;
-                width: 100%;
-            }
-            
-            .newsletter-btn {
-                margin-top: 0.5rem;
-                padding: 0.8rem;
             }
         }
     </style>
@@ -679,22 +372,15 @@
     <!-- Header -->
     <header>
         <div class="container header-container">
-            <div class="logo">
-                <span class="logo-icon">📱</span>
-                Smart <span>Deals</span>
-            </div>
+            <div class="logo">Smart <span>Deals</span></div>
             <nav>
                 <ul>
                     <li><a href="#">Home</a></li>
                     <li><a href="#products">Products</a></li>
-                    <li><a href="#features">Why Us</a></li>
+                    <li><a href="#features">Features</a></li>
                     <li><a href="#footer">Contact</a></li>
                 </ul>
             </nav>
-            <div class="header-actions">
-                <button class="search-btn">🔍</button>
-                <button class="cart-btn">🛒</button>
-            </div>
         </div>
     </header>
 
@@ -706,46 +392,177 @@
     <!-- Hero Section -->
     <section class="hero">
         <div class="container">
-            <h1>Premium Smartphones <br>at 49% OFF</h1>
+            <h1>Premium Smartphones at 49% OFF</h1>
             <p>Don't miss this exclusive offer on all top brands including Apple, Samsung, Google Pixel, OnePlus and more. Limited time only!</p>
             <a href="#products" class="btn">Shop Now</a>
-            <a href="#features" class="btn btn-secondary">Learn More</a>
         </div>
     </section>
-
-    <!-- Brands Section -->
-    <section class="brands">
-        <div class="container brands-container">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple" class="brand-logo">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Samsung_Logo.svg" alt="Samsung" class="brand-logo">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a2/Google_Pixel_Super_G_Logo.svg" alt="Google Pixel" class="brand-logo">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/OnePlus_logo.svg" alt="OnePlus" class="brand-logo">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/d/d8/Xiaomi_logo_%282021-%29.svg" alt="Xiaomi" class="brand-logo">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Oppo_LOGO_2019.png" alt="Oppo" class="brand-logo">
-        </div>
-    </section>
-
-    <!-- Ad Section 1 -->
-    <div class="container">
-        <div class="ad-section">
-            <div class="ad-label">Advertisement</div>
-            <div class="ad-container">
-                <!-- Google AdSense Ad Unit -->
-                <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3435950227164410" crossorigin="anonymous"></script>
-                <ins class="adsbygoogle"
-                    style="display:block"
-                    data-ad-client="ca-pub-3435950227164410"
-                    data-ad-slot="1234567890"
-                    data-ad-format="auto"
-                    data-full-width-responsive="true"></ins>
-                <script>
-                    (adsbygoogle = window.adsbygoogle || []).push({});
-                </script>
-            </div>
-        </div>
-    </div>
 
     <!-- Products Section -->
     <section class="products" id="products">
         <div class="container">
-            <
+            <h2 class="section-title">Featured Smartphones</h2>
+            <div class="product-grid">
+                <!-- iPhone 15 Pro Max -->
+                <div class="product-card">
+                    <div class="product-badge">49% OFF</div>
+                    <div class="product-image">
+                        <img src="https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-15-pro-max.jpg" alt="iPhone 15 Pro Max">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">iPhone 15 Pro Max</h3>
+                        <div class="product-price">
+                            <span class="original-price">₹1,59,900</span>
+                            <span class="discounted-price">₹81,549</span>
+                            <span class="discount-percent">49% OFF</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="buy-btn">Buy Now</button>
+                            <button class="cart-add-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Samsung Galaxy S24 Ultra -->
+                <div class="product-card">
+                    <div class="product-badge">49% OFF</div>
+                    <div class="product-image">
+                        <img src="https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s24-ultra.jpg" alt="Samsung Galaxy S24 Ultra">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Samsung Galaxy S24 Ultra</h3>
+                        <div class="product-price">
+                            <span class="original-price">₹1,29,999</span>
+                            <span class="discounted-price">₹66,299</span>
+                            <span class="discount-percent">49% OFF</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="buy-btn">Buy Now</button>
+                            <button class="cart-add-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Google Pixel 8 Pro -->
+                <div class="product-card">
+                    <div class="product-badge">49% OFF</div>
+                    <div class="product-image">
+                        <img src="https://fdn2.gsmarena.com/vv/bigpic/google-pixel-8-pro.jpg" alt="Google Pixel 8 Pro">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Google Pixel 8 Pro</h3>
+                        <div class="product-price">
+                            <span class="original-price">₹1,06,999</span>
+                            <span class="discounted-price">₹54,569</span>
+                            <span class="discount-percent">49% OFF</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="buy-btn">Buy Now</button>
+                            <button class="cart-add-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- OnePlus 12 -->
+                <div class="product-card">
+                    <div class="product-badge">49% OFF</div>
+                    <div class="product-image">
+                        <img src="https://fdn2.gsmarena.com/vv/bigpic/oneplus-12.jpg" alt="OnePlus 12">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">OnePlus 12</h3>
+                        <div class="product-price">
+                            <span class="original-price">₹69,999</span>
+                            <span class="discounted-price">₹35,699</span>
+                            <span class="discount-percent">49% OFF</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="buy-btn">Buy Now</button>
+                            <button class="cart-add-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Smart Deals?</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🚚</div>
+                    <h3 class="feature-title">Free Shipping</h3>
+                    <p>Free delivery across India on all orders</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3 class="feature-title">Secure Payment</h3>
+                    <p>100% secure payment with SSL encryption</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">↩️</div>
+                    <h3 class="feature-title">Easy Returns</h3>
+                    <p>30-day return policy for all products</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📞</div>
+                    <h3 class="feature-title">24/7 Support</h3>
+                    <p>Round-the-clock customer support</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Smart Deals</h3>
+                    <p>Your one-stop destination for premium smartphones at unbeatable prices.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Products</h3>
+                    <ul>
+                        <li><a href="#">iPhone Series</a></li>
+                        <li><a href="#">Samsung Galaxy</a></li>
+                        <li><a href="#">Google Pixel</a></li>
+                        <li><a href="#">OnePlus</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li>Email: support@smartdeals.com</li>
+                        <li>Phone: +91 98765 43210</li>
+                        <li>Address: Mumbai, India</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Smart Deals. Made with ❤️ for web development learning</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Add to cart functionality
+        document.querySelectorAll('.cart-add-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const productTitle = this.closest('.product-card').querySelector('.product-title').textContent;
+                alert(`${productTitle} added to cart!`);
+            });
+        });
+
+        // Buy now functionality
+        document.querySelectorAll('.buy-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const productTitle = this.closest('.product-card').querySelector('.product-title').textContent;
+                alert(`Proceeding to checkout for ${productTitle}`);
+            });
+        });
+    </script>
+</body>
+</html>
